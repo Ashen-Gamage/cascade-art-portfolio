@@ -1,0 +1,6 @@
+export type PhotoProject = { slug:string; title:string; category:string; year:string; description:string; cover:string; images:string[] };
+export const projects: PhotoProject[] = [
+ {slug:'the-quiet-between',title:'The quiet between',category:'Landscape',year:'2025',description:'A study of open skies, distant horizons and the soft turn of afternoon light.',cover:'https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1400&q=85',images:['https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1400&q=85']},
+ {slug:'open-country',title:'Open country',category:'Travel',year:'2025',description:'A collection from the road, gathered slowly and in good light.',cover:'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=85',images:['https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=85']},
+ {slug:'last-light',title:'Last light',category:'Nature',year:'2024',description:'Evening light over a landscape at rest.',cover:'https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1200&q=85',images:['https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=1200&q=85']}
+];

@@ -1,0 +1,1 @@
+export function Footer(){return <footer className="site-footer"><a className="footer-brand" href="#top">CASCADE ART<span>PHOTOGRAPHY</span></a><span>INDEPENDENT PHOTOGRAPHY · 2025</span><a href="https://www.facebook.com/cascadeartphotography" target="_blank" rel="noreferrer">FACEBOOK ↗</a><span>© CASCADE ART</span></footer>}

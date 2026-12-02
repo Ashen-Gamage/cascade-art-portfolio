@@ -1,0 +1,3 @@
+module.exports=[18622,(a,b,c)=>{b.exports=a.x("next/dist/compiled/next-server/app-page-turbo.runtime.prod.js",()=>require("next/dist/compiled/next-server/app-page-turbo.runtime.prod.js"))},4776,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(6722);a.n(d("[project]/node_modules/.pnpm/next@16.4.6_@types+node@22._8d5fb1d1fe7f3c76e439ca8dbd14f44c/node_modules/next/dist/client/components/builtin/global-error.js"))},99197,a=>{"use strict";var b=a.i(4776);a.n(b)},94779,function(a){a.n(a.i(99197))},38182,(a,b,c)=>{"use strict";b.exports=a.r(18622)},6722,(a,b,c)=>{"use strict";b.exports=a.r(38182).vendored["react-rsc"].ReactServerDOMTurbopackServer}];
+
+//# sourceMappingURL=%5Broot-of-the-server%5D__01c1-ku1o5uo4._.js.map

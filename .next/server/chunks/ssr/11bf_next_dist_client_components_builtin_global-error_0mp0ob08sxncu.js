@@ -1,0 +1,3 @@
+module.exports=[4776,(a,b,c)=>{let{createClientModuleProxy:d}=a.r(6722);a.n(d("[project]/node_modules/.pnpm/next@16.4.6_@types+node@22._8d5fb1d1fe7f3c76e439ca8dbd14f44c/node_modules/next/dist/client/components/builtin/global-error.js"))},99197,a=>{"use strict";var b=a.i(4776);a.n(b)},94779,function(a){a.n(a.i(99197))}];
+
+//# sourceMappingURL=11bf_next_dist_client_components_builtin_global-error_0mp0ob08sxncu.js.map
